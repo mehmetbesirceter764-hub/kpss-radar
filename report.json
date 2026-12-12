@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-11T06:56:19.386571+00:00",
+  "generated_at": "2026-12-12T06:54:37.965150+00:00",
   "status": "ok",
   "summary": {
     "total_items": 0,
     "sources_checked": 2,
-    "links_discovered": 7,
-    "pages_checked": 7,
-    "rejected_pages": 7
+    "links_discovered": 6,
+    "pages_checked": 6,
+    "rejected_pages": 6
   },
   "counters": {
     "sources_checked": 2,
-    "links_discovered": 7,
-    "pages_checked": 7,
-    "rejected_pages": 7,
+    "links_discovered": 6,
+    "pages_checked": 6,
+    "rejected_pages": 6,
     "rejection_reasons": {
-      "recruitment_term_not_found": 7
+      "recruitment_term_not_found": 6
     }
   },
   "source_stats": [
@@ -22,8 +22,8 @@
       "source": "ÖSYM duyuruları",
       "source_url": "https://www.osym.gov.tr/",
       "source_accessed": true,
-      "links_discovered": 7,
-      "pages_checked": 7,
+      "links_discovered": 6,
+      "pages_checked": 6,
       "items_found": 0,
       "error": null
     },
