@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T18:41:54.698749+00:00",
-  "status": "partial",
+  "generated_at": "2026-12-28T23:37:35.219404+00:00",
+  "status": "ok",
   "summary": {
     "total_items": 0,
     "sources_checked": 2,
@@ -19,11 +19,11 @@
     {
       "source": "ÖSYM duyuruları",
       "source_url": "https://www.osym.gov.tr/",
-      "source_accessed": false,
+      "source_accessed": true,
       "links_discovered": 0,
       "pages_checked": 0,
       "items_found": 0,
-      "error": "HTTPSConnectionPool(host='www.osym.gov.tr', port=443): Read timed out. (read timeout=20)"
+      "error": null
     },
     {
       "source": "Kariyer Kapısı",
@@ -37,11 +37,5 @@
   ],
   "total_items": 0,
   "items": [],
-  "errors": [
-    {
-      "source": "ÖSYM duyuruları",
-      "url": "https://www.osym.gov.tr/",
-      "error": "HTTPSConnectionPool(host='www.osym.gov.tr', port=443): Read timed out. (read timeout=20)"
-    }
-  ]
+  "errors": []
 }
