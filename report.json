@@ -1,28 +1,31 @@
 {
-  "generated_at": "2026-12-30T23:50:41.298288+00:00",
+  "generated_at": "2026-12-31T20:46:40.869180+00:00",
   "status": "ok",
   "summary": {
-    "total_items": 0,
+    "total_items": 1,
     "sources_checked": 2,
-    "links_discovered": 0,
-    "pages_checked": 0,
-    "rejected_pages": 0
+    "links_discovered": 6,
+    "pages_checked": 6,
+    "rejected_pages": 5
   },
   "counters": {
     "sources_checked": 2,
-    "links_discovered": 0,
-    "pages_checked": 0,
-    "rejected_pages": 0,
-    "rejection_reasons": {}
+    "links_discovered": 6,
+    "pages_checked": 6,
+    "rejected_pages": 5,
+    "rejection_reasons": {
+      "recruitment_term_not_found": 3,
+      "exam_announcement": 2
+    }
   },
   "source_stats": [
     {
       "source": "ÖSYM duyuruları",
       "source_url": "https://www.osym.gov.tr/",
       "source_accessed": true,
-      "links_discovered": 0,
-      "pages_checked": 0,
-      "items_found": 0,
+      "links_discovered": 6,
+      "pages_checked": 6,
+      "items_found": 1,
       "error": null
     },
     {
@@ -35,7 +38,21 @@
       "error": null
     }
   ],
-  "total_items": 0,
-  "items": [],
+  "total_items": 1,
+  "items": [
+    {
+      "source": "ÖSYM duyuruları",
+      "source_url": "https://www.osym.gov.tr/kpss-20263-saglik-bakanliginin-sozlesmeli-personel-pozisyonlarina-yerlestirme-yapmak-icin-adaylardan-tercih-alinmasi-20261230092040714",
+      "title": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması | T.C. Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı",
+      "recruitment_match": true,
+      "education_match": "not_confirmed",
+      "kpss_mentioned": true,
+      "application_deadline": null,
+      "application_status": "unknown",
+      "last_checked": "2026-12-31T20:46:40.869180+00:00",
+      "verification": "manual_review_required",
+      "snippet": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması | T.C. Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması DUYURU (30 Aralık 2026) KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması Sağlık Bakanlığının sözleşmeli personel pozisyonlarına, 657 sayılı Devlet Memurları Kanunu’nun 4/B maddesi ile 663 sayılı Kanun Hükmünde Kararname’nin 45/A maddesi kapsamında istihdam edilmek üzere ÖSYM tarafından yerleştirme yapılacaktır. Adaylar tercihlerini, 30 "
+    }
+  ],
   "errors": []
 }
