@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:46:40.869180+00:00",
+  "generated_at": "2027-01-01T21:08:25.217029+00:00",
   "status": "ok",
   "summary": {
     "total_items": 1,
@@ -14,8 +14,7 @@
     "pages_checked": 6,
     "rejected_pages": 5,
     "rejection_reasons": {
-      "recruitment_term_not_found": 3,
-      "exam_announcement": 2
+      "recruitment_term_not_found": 5
     }
   },
   "source_stats": [
@@ -49,7 +48,7 @@
       "kpss_mentioned": true,
       "application_deadline": null,
       "application_status": "unknown",
-      "last_checked": "2026-12-31T20:46:40.869180+00:00",
+      "last_checked": "2027-01-01T21:08:25.217029+00:00",
       "verification": "manual_review_required",
       "snippet": "KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması | T.C. Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması DUYURU (30 Aralık 2026) KPSS-2026/3: Sağlık Bakanlığının Sözleşmeli Personel Pozisyonlarına Yerleştirme Yapmak İçin Adaylardan Tercih Alınması Sağlık Bakanlığının sözleşmeli personel pozisyonlarına, 657 sayılı Devlet Memurları Kanunu’nun 4/B maddesi ile 663 sayılı Kanun Hükmünde Kararname’nin 45/A maddesi kapsamında istihdam edilmek üzere ÖSYM tarafından yerleştirme yapılacaktır. Adaylar tercihlerini, 30 "
     }
